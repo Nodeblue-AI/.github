@@ -49,7 +49,7 @@ Nexus was first built on the open source connectors above.
 
 ### Get in touch
 
-We are a small group of researchers and engineers in St. Petersburg, Florida, with backgrounds that include Tesla and Applied Materials. If you work with control systems or are thinking about the same problems, we would like to hear from you: [contact@nodeblue.ai](mailto:contact@nodeblue.ai).
+We are a small group of researchers and engineers in St. Petersburg, Florida, with backgrounds that include Tesla, Linde, and Applied Materials. If you work with control systems or are thinking about the same problems, we would like to hear from you: [contact@nodeblue.ai](mailto:contact@nodeblue.ai).
 
 <p align="left">
   <a href="https://www.nodeblue.ai/about">About</a> &nbsp;·&nbsp; <a href="https://www.nodeblue.ai/blog">Writing</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/company/91704671/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@NodeblueAI">YouTube</a> &nbsp;·&nbsp; <a href="https://x.com/NodeblueAI">X</a>
